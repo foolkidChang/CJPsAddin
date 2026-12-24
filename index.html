@@ -513,7 +513,7 @@ table.wrap td,table.wrap th{white-space:normal}
     <div class="more-body">
     <p class="lead">執行一次安裝程式，之後<b class="hl">每次開 Excel 都會自動載入</b>，不用再設定。</p>
 
-    <div class="pending"><span>📦</span><span><a class="dl-btn" href="files/CJPsAddin_v1.16.01.00.zip" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>下載增益集 v1.16.01.00 (zip)</a> 內含增益集 <code>CJPsAddin.xla</code> 與安裝程式。練習檔不在 zip 裡，請到篩選強化、兩表比對、單表比對、資料拆檔、整表匯入各單元下載。</span></div>
+    <div class="pending"><span>📦</span><span><a class="dl-btn" href="files/CJPsAddin_v1.16.02.00.zip" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>下載增益集 v1.16.02.00 (zip)</a> 內含增益集 <code>CJPsAddin.xla</code> 與安裝程式。練習檔不在 zip 裡，請到篩選強化、兩表比對、單表比對、資料拆檔、整表匯入各單元下載。</span></div>
 
     <div class="steps">
       <div class="step"><span class="step-n">步驟 1</span><h3>下載並解壓縮</h3><p>在 zip 上按右鍵 →「全部解壓縮」。不要直接在 zip 裡執行，安裝程式要和 <code>CJPsAddin.xla</code> 放在同一個資料夾</p></div>
@@ -539,7 +539,7 @@ table.wrap td,table.wrap th{white-space:normal}
         <ol class="tight" style="margin-top:8px">
           <li>複製增益集到 <code>D:\VBA</code> (失敗改用 <code>C:\VBA</code>)，設為唯讀</li>
           <li>寫入 Excel 啟動設定，<b class="hl">開 Excel 自動載入</b></li>
-          <li>快速存取工具列加入 3 個按鈕 (Alt+1～3；新版 Microsoft 365 可能要<a href="#qat-note">手動調整順序</a>)</li>
+          <li>快速存取工具列加入 3 個按鈕 (Alt+1～3；順序不對時看<a href="#qat-note">這裡</a>)</li>
           <li>安裝資料夾加入 Excel <b class="hl">信任位置</b></li>
           <li>「啟用所有巨集」會改成「停用並通知」，<b>只收緊、不放寬</b> (<a href="#macro-note">自己的巨集檔怎麼辦？</a>)</li>
           <li>不覆寫公司的 Office 安全性原則</li>
@@ -551,7 +551,7 @@ table.wrap td,table.wrap th{white-space:normal}
 
     <div class="panel" id="qat-note" style="margin-top:14px">
       <h3>快速存取工具列的按鈕沒有排在最前面？</h3>
-      <p style="margin-top:6px">新版的 Microsoft 365 Excel (左上角有「自動儲存」開關) 可能會把 3 個按鈕排到後面，<kbd>Alt</kbd>+<kbd>1</kbd>～<kbd>3</kbd> 就不會對應到它們。手動調整一次就好，之後會記住：</p>
+      <p style="margin-top:6px">用 v1.16.02.00 以前的安裝程式時，Microsoft 365 Excel (左上角有「自動儲存」開關) 會把 3 個按鈕排到後面，<kbd>Alt</kbd>+<kbd>1</kbd>～<kbd>3</kbd> 就不會對應到它們。<b>下載新版重新安裝一次就會修正</b>；仍然不對時，可以手動調整，之後會記住：</p>
       <ol class="tight" style="margin-top:8px">
         <li>在快速存取工具列任一個按鈕上按右鍵 →「自訂快速存取工具列」</li>
         <li>在右邊的清單選「篩選強化_完全比對」，按清單右側的「▲」(上移)，一直移到最上面</li>
